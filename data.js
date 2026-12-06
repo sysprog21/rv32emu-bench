@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1794292701970,
+  "lastUpdate": 1796594713506,
   "repoUrl": "https://github.com/sysprog21/rv32emu",
   "entries": {
     "Benchmarks": [
@@ -55412,6 +55412,72 @@ window.BENCHMARK_DATA = {
             "range": "± 26.619",
             "unit": "iterations/sec",
             "extra": "5 runs on AMD EPYC 9V45 96-Core Processor"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jserv@ccns.ncku.edu.tw",
+            "name": "Jim Huang",
+            "username": "jserv"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "33a7730fc37a09e72c2904ffd3a782d37419a02a",
+          "message": "Merge pull request #847 from aokblast/users/aokblast/fix_fbsd_build\n\nDetect JIT and CET support from the compiler",
+          "timestamp": "2026-12-07T05:53:45+08:00",
+          "tree_id": "4b43456a86bb220efb3fe9e4f15facec440d45af",
+          "url": "https://github.com/sysprog21/rv32emu/commit/33a7730fc37a09e72c2904ffd3a782d37419a02a"
+        },
+        "date": 1796594712331,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Dhrystone (T1C)",
+            "value": 22207.25,
+            "range": "± 25.825",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 7763 64-Core Processor"
+          },
+          {
+            "name": "CoreMark (T1C)",
+            "value": 19776.566,
+            "range": "± 22.512",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 7763 64-Core Processor"
+          },
+          {
+            "name": "Dhrystone (T2C)",
+            "value": 85233.5,
+            "range": "± 827.566",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 9V45 96-Core Processor"
+          },
+          {
+            "name": "CoreMark (T2C)",
+            "value": 38807.771,
+            "range": "± 100.806",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 9V45 96-Core Processor"
+          },
+          {
+            "name": "Dhrystone",
+            "value": 3290,
+            "range": "± 18.421",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 9V74 80-Core Processor"
+          },
+          {
+            "name": "CoreMark",
+            "value": 2537.606,
+            "range": "± 43.641",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 9V74 80-Core Processor"
           }
         ]
       }
