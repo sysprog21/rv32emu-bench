@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796594713506,
+  "lastUpdate": 1797764858743,
   "repoUrl": "https://github.com/sysprog21/rv32emu",
   "entries": {
     "Benchmarks": [
@@ -55478,6 +55478,72 @@ window.BENCHMARK_DATA = {
             "range": "± 43.641",
             "unit": "iterations/sec",
             "extra": "5 runs on AMD EPYC 9V74 80-Core Processor"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jserv@ccns.ncku.edu.tw",
+            "name": "Jim Huang",
+            "username": "jserv"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6d75b8fce7c285439af0e77f0d3e773e3a3a00cc",
+          "message": "Merge pull request #827 from ChinYikMing/bump-guestOS-Linux-LTS-version\n\nBump Linux version to LTS v6.18.x",
+          "timestamp": "2026-12-20T18:43:08+08:00",
+          "tree_id": "53edaa1abeb6a2d622a2f9ec433d47e7e05daee9",
+          "url": "https://github.com/sysprog21/rv32emu/commit/6d75b8fce7c285439af0e77f0d3e773e3a3a00cc"
+        },
+        "date": 1797764858132,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Dhrystone (T1C)",
+            "value": 44735,
+            "range": "± 274.213",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 9V45 96-Core Processor"
+          },
+          {
+            "name": "CoreMark (T1C)",
+            "value": 35189.162,
+            "range": "± 336.2",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 9V45 96-Core Processor"
+          },
+          {
+            "name": "Dhrystone (T2C)",
+            "value": 45261.6,
+            "range": "± 105.206",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 7763 64-Core Processor"
+          },
+          {
+            "name": "CoreMark (T2C)",
+            "value": 23541.995,
+            "range": "± 21.737",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 7763 64-Core Processor"
+          },
+          {
+            "name": "Dhrystone",
+            "value": 4591.4,
+            "range": "± 6.107",
+            "unit": "DMIPS",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          },
+          {
+            "name": "CoreMark",
+            "value": 3534.641,
+            "range": "± 7.844",
+            "unit": "iterations/sec",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
           }
         ]
       }
