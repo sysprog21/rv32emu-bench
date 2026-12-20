@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797764858743,
+  "lastUpdate": 1797795885750,
   "repoUrl": "https://github.com/sysprog21/rv32emu",
   "entries": {
     "Benchmarks": [
@@ -55544,6 +55544,72 @@ window.BENCHMARK_DATA = {
             "range": "± 7.844",
             "unit": "iterations/sec",
             "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jserv@ccns.ncku.edu.tw",
+            "name": "Jim Huang",
+            "username": "jserv"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "02e504242da80fd6f9776167fd9b87e8a865d84e",
+          "message": "Merge pull request #857 from sysprog21/pin-linux-6.18.68\n\nFix boot test failures after the Linux 6.18 bump",
+          "timestamp": "2026-12-21T03:32:22+08:00",
+          "tree_id": "4af8715f0c11d97a15e9ee22eae4649ba6ede93b",
+          "url": "https://github.com/sysprog21/rv32emu/commit/02e504242da80fd6f9776167fd9b87e8a865d84e"
+        },
+        "date": 1797795885388,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Dhrystone (T1C)",
+            "value": 33699.4,
+            "range": "± 30.088",
+            "unit": "DMIPS",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          },
+          {
+            "name": "CoreMark (T1C)",
+            "value": 26815.253,
+            "range": "± 14.249",
+            "unit": "iterations/sec",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          },
+          {
+            "name": "Dhrystone (T2C)",
+            "value": 62276,
+            "range": "± 1463.912",
+            "unit": "DMIPS",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          },
+          {
+            "name": "CoreMark (T2C)",
+            "value": 28307.244,
+            "range": "± 23.075",
+            "unit": "iterations/sec",
+            "extra": "5 runs on Intel(R) Xeon(R) 6975P-C"
+          },
+          {
+            "name": "Dhrystone",
+            "value": 3270.4,
+            "range": "± 46.785",
+            "unit": "DMIPS",
+            "extra": "5 runs on AMD EPYC 9V74 80-Core Processor"
+          },
+          {
+            "name": "CoreMark",
+            "value": 2535.135,
+            "range": "± 33.394",
+            "unit": "iterations/sec",
+            "extra": "5 runs on AMD EPYC 9V74 80-Core Processor"
           }
         ]
       }
